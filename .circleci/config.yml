@@ -8,9 +8,9 @@ jobs:
     executor: win/default
     steps:
       - checkout
-      - run : Write-Host 'Hello, Windows'
+      - run : Write-Host "Done, correctly"
 
 workflows:
-  RGG:
+  workflow:
     jobs:
       - build
